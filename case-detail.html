@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>案例详情 - 醇基液体燃料</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入字体图标 -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 引入高级中文字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- 自定义配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkGreen: '#0a3d30',
+                        greenLight: '#105c4b',
+                        greenBg: '#f8faf9',
+                    },
+                    fontFamily: {
+                        serifSc: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-serifSc bg-greenBg text-gray-800">
+    <!-- 导航栏 -->
+    <nav class="bg-darkGreen text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <!-- 品牌logo -->
+                <a href="#" class="flex items-center gap-2 text-2xl font-bold tracking-wider">
+				<img src="images/logo.png" alt="盛弘图能源logo" class="h-10 w-auto">
+				盛弘图能源
+				</a>
+                
+                <!-- 移动端菜单按钮 -->
+                <button id="menuBtn" class="md:hidden text-white focus:outline-none">
+                    <i class="fa fa-bars text-xl"></i>
+                </button>
+                
+                <!-- 导航菜单 -->
+                <ul id="navMenu" class="hidden md:flex space-x-8 uppercase text-sm font-semibold">
+                    <li><a href="index.html#home" class="hover:text-green-200 transition-colors">首页</a></li>
+                    <li><a href="index.html#about" class="hover:text-green-200 transition-colors">关于我们</a></li>
+                    <li><a href="index.html#fuel-intro" class="hover:text-green-200 transition-colors">醇基液体燃料介绍</a></li>
+                    <li><a href="index.html#projects" class="hover:text-green-200 transition-colors">公司项目</a></li>
+                    <li><a href="index.html#cases" class="hover:text-green-200 transition-colors">案例</a></li>
+                    <li><a href="index.html#news" class="hover:text-green-200 transition-colors">新闻动态</a></li>
+                </ul>
+            </div>
+            
+            <!-- 移动端展开菜单 -->
+            <ul id="mobileMenu" class="hidden md:hidden mt-4 space-y-3 uppercase text-sm font-semibold">
+                <li><a href="index.html#home" class="block hover:text-green-200 transition-colors">首页</a></li>
+                <li><a href="index.html#about" class="block hover:text-green-200 transition-colors">关于我们</a></li>
+                <li><a href="index.html#fuel-intro" class="block hover:text-green-200 transition-colors">醇基液体燃料介绍</a></li>
+                <li><a href="index.html#projects" class="block hover:text-green-200 transition-colors">公司项目</a></li>
+                <li><a href="index.html#cases" class="block hover:text-green-200 transition-colors">案例</a></li>
+                <li><a href="index.html#news" class="block hover:text-green-200 transition-colors">新闻动态</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 案例详情内容 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <!-- 返回按钮 -->
+                <a href="index.html#cases" class="inline-block mb-8 text-darkGreen hover:text-greenLight">
+                    <i class="fa fa-arrow-left mr-2"></i> 返回案例列表
+                </a>
+                
+                <!-- 案例内容 -->
+                <div id="caseContent" class="prose max-w-none">
+                    <!-- 案例1：餐饮行业应用 -->
+                    <div id="case1" class="hidden">
+                        <h1 class="text-3xl font-bold text-darkGreen mb-6">餐饮行业应用案例</h1>
+                        <p class="text-sm text-gray-500 mb-8">项目完成时间：2025-08-15</p>
+                        
+                        <div class="grid md:grid-cols-2 gap-6 mb-8">
+                            <img src="https://picsum.photos/id/1076/800/600" alt="餐饮行业应用案例-1" class="w-full h-auto rounded-sm">
+                            <img src="https://picsum.photos/id/1080/800/600" alt="餐饮行业应用案例-2" class="w-full h-auto rounded-sm">
+                        </div>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">项目概况</h2>
+                        <p class="mb-4 leading-relaxed">
+                            本项目为国内知名连锁餐饮品牌提供醇基液体燃料整体替换解决方案，涉及全国范围内500+门店的厨房炉灶燃料改造。该餐饮品牌此前主要使用液化气作为烹饪燃料，存在成本高、安全风险大、环保不达标等问题。
+                        </p>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">改造方案</h2>
+                        <p class="mb-4 leading-relaxed">
+                            1. 燃料替换：将原有液化气全部替换为我公司研发的专用餐饮醇基液体燃料；<br>
+                            2. 设备改造：为各门店厨房炉灶进行适配性改造，确保燃料燃烧效率最大化；<br>
+                            3. 安全升级：安装专用的燃料储存设备和安全防护系统；<br>
+                            4. 培训服务：为门店厨师和管理人员提供醇基燃料使用和安全操作培训。
+                        </p>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">项目成效</h2>
+                        <ul class="list-disc list-inside space-y-2 mb-6">
+                            <li>成本降低：燃料使用成本相比液化气降低25%，年节省燃料费用超800万元</li>
+                            <li>安全提升：无液化气钢瓶爆炸风险，全年无安全事故发生</li>
+                            <li>环保达标：燃烧无黑烟、无异味，符合各地环保排放标准</li>
+                            <li>效率提高：火力更稳定，烹饪效率提升10%</li>
+                        </ul>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">客户反馈</h2>
+                        <p class="leading-relaxed">
+                            改造完成后，该餐饮品牌对醇基液体燃料的使用效果非常满意，计划在未来一年内将剩余的1000+门店全部完成改造。项目的成功实施也为餐饮行业燃料升级改造提供了可复制的标杆案例。
+                        </p>
+                    </div>
+                    
+                    <!-- 案例2：农村采暖改造 -->
+                    <div id="case2" class="hidden">
+                        <h1 class="text-3xl font-bold text-darkGreen mb-6">国家方面应用</h1>
+                        <p class="text-sm text-gray-500 mb-8">发布时间时间：2025-10-20</p>
+                        
+                        <div class="grid md:grid-cols-2 gap-6 mb-8">
+                            <img src="images/yayunhui.png" alt="亚运会" class="w-full h-auto rounded-sm">
+                            <img src="images/bingdundun.png" alt="冰墩墩" class="w-full h-auto rounded-sm">
+                        </div>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">项目概况</h2>
+                        <p class="mb-4 leading-relaxed">
+                            冰墩墩烧制、杭州亚运会主火炬燃烧均采用醇基液体燃料。
+                        </p>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">改造方案</h2>
+                        <p class="mb-4 leading-relaxed">
+                            1. 锅炉改造：对原有燃煤锅炉进行改造，适配醇基液体燃料燃烧；<br>
+                            2. 燃料供应：建立区域燃料配送中心，确保采暖季燃料稳定供应；<br>
+                            3. 温控系统：为每户安装智能温控系统，提高采暖效率；<br>
+                            4. 补贴申请：协助农户申请政府环保改造补贴。
+                        </p>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">项目成效</h2>
+                        <ul class="list-disc list-inside space-y-2 mb-6">
+                            <li>环保改善：该区域PM2.5浓度下降35%，空气质量明显改善</li>
+                            <li>成本可控：采暖费用相比燃煤略有增加，但政府补贴后基本持平</li>
+                            <li>安全可靠：无燃煤一氧化碳中毒风险，使用更安全</li>
+                            <li>体验提升：采暖温度更稳定，室内环境更舒适</li>
+                        </ul>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">推广价值</h2>
+                        <p class="leading-relaxed">
+                            该项目成为北方农村采暖"煤改醇"的成功范例，当地政府计划在未来三年内推广至1万户农户。我公司也因此获得了"环保贡献企业"称号。
+                        </p>
+                    </div>
+                    
+                    <!-- 案例3：物流车队改造 -->
+                    <div id="case3" class="hidden">
+                        <h1 class="text-3xl font-bold text-darkGreen mb-6">物流车队改造案例</h1>
+                        <p class="text-sm text-gray-500 mb-8">项目完成时间：2025-09-05</p>
+                        
+                        <div class="grid md:grid-cols-2 gap-6 mb-8">
+                            <img src="https://picsum.photos/id/1069/800/600" alt="物流车队改造案例-1" class="w-full h-auto rounded-sm">
+                            <img src="https://picsum.photos/id/1072/800/600" alt="物流车队改造案例-2" class="w-full h-auto rounded-sm">
+                        </div>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">项目概况</h2>
+                        <p class="mb-4 leading-relaxed">
+                            本项目为某大型物流公司的200台货运车辆实施M100甲醇燃料改造，替换原有柴油燃料。该物流公司主要从事省际货物运输，燃油成本占运营成本的40%以上，降本增效需求迫切。
+                        </p>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">改造方案</h2>
+                        <p class="mb-4 leading-relaxed">
+                            1. 发动机改造：为车辆发动机安装甲醇燃料专用改装套件；<br>
+                            2. 燃料供应：在物流园区建设专用甲醇燃料加注站；<br>
+                            3. 监控系统：安装燃料消耗和车辆运行状态监控系统；<br>
+                            4. 维保服务：建立专门的甲醇汽车维修保养团队。
+                        </p>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">项目成效</h2>
+                        <ul class="list-disc list-inside space-y-2 mb-6">
+                            <li>成本降低：燃料成本相比柴油降低35%，单台车年节省燃油费超3万元</li>
+                            <li>排放减少：碳排放降低15%，颗粒物排放降低80%，符合国六排放标准</li>
+                            <li>动力保障：发动机动力基本与柴油相当，满足货运需求</li>
+                            <li>政策支持：获得地方政府新能源汽车运营补贴</li>
+                        </ul>
+                        
+                        <h2 class="text-2xl font-semibold text-greenLight mb-4">后续规划</h2>
+                        <p class="leading-relaxed">
+                            基于首批200台车的成功改造经验，该物流公司计划在2026年将剩余的800台车辆全部完成甲醇燃料改造，并与我公司签订了5年的燃料供应协议。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 根据URL参数显示对应案例
+        function showCaseDetail() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const caseId = urlParams.get('id');
+            
+            if (caseId) {
+                const caseElement = document.getElementById(`case${caseId}`);
+                if (caseElement) {
+                    caseElement.classList.remove('hidden');
+                } else {
+                    // 默认显示第一个案例
+                    document.getElementById('case1').classList.remove('hidden');
+                }
+            } else {
+                // 默认显示第一个案例
+                document.getElementById('case1').classList.remove('hidden');
+            }
+        }
+
+        // 页面加载时显示案例详情
+        window.addEventListener('load', showCaseDetail);
+    </script>
+</body>
+</html>

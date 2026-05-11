@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新闻详情 - 醇基液体燃料</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入字体图标 -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 引入高级中文字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- 自定义配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkGreen: '#0a3d30',
+                        greenLight: '#105c4b',
+                        greenBg: '#f8faf9',
+                    },
+                    fontFamily: {
+                        serifSc: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-serifSc bg-greenBg text-gray-800">
+    <!-- 导航栏 -->
+    <nav class="bg-darkGreen text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <!-- 品牌logo -->
+                <a href="#" class="flex items-center gap-2 text-2xl font-bold tracking-wider">
+				<img src="images/logo.png" alt="盛弘图能源logo" class="h-10 w-auto">
+				盛弘图能源
+				</a>
+                
+                <!-- 移动端菜单按钮 -->
+                <button id="menuBtn" class="md:hidden text-white focus:outline-none">
+                    <i class="fa fa-bars text-xl"></i>
+                </button>
+                
+                <!-- 导航菜单 -->
+                <ul id="navMenu" class="hidden md:flex space-x-8 uppercase text-sm font-semibold">
+                    <li><a href="index.html#home" class="hover:text-green-200 transition-colors">首页</a></li>
+                    <li><a href="index.html#about" class="hover:text-green-200 transition-colors">关于我们</a></li>
+                    <li><a href="index.html#fuel-intro" class="hover:text-green-200 transition-colors">醇基液体燃料介绍</a></li>
+                    <li><a href="index.html#projects" class="hover:text-green-200 transition-colors">公司项目</a></li>
+                    <li><a href="index.html#cases" class="hover:text-green-200 transition-colors">案例</a></li>
+                    <li><a href="index.html#news" class="hover:text-green-200 transition-colors">新闻动态</a></li>
+                </ul>
+            </div>
+            
+            <!-- 移动端展开菜单 -->
+            <ul id="mobileMenu" class="hidden md:hidden mt-4 space-y-3 uppercase text-sm font-semibold">
+                <li><a href="index.html#home" class="block hover:text-green-200 transition-colors">首页</a></li>
+                <li><a href="index.html#about" class="block hover:text-green-200 transition-colors">关于我们</a></li>
+                <li><a href="index.html#fuel-intro" class="block hover:text-green-200 transition-colors">醇基液体燃料介绍</a></li>
+                <li><a href="index.html#projects" class="block hover:text-green-200 transition-colors">公司项目</a></li>
+                <li><a href="index.html#cases" class="block hover:text-green-200 transition-colors">案例</a></li>
+                <li><a href="index.html#news" class="block hover:text-green-200 transition-colors">新闻动态</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 新闻详情内容 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <!-- 返回按钮 -->
+                <a href="index.html#news" class="inline-block mb-8 text-darkGreen hover:text-greenLight">
+                    <i class="fa fa-arrow-left mr-2"></i> 返回新闻列表
+                </a>
+                
+                <!-- 新闻内容 -->
+                <div id="newsContent" class="prose max-w-none">
+                    <!-- 新闻1内容 -->
+                    <div id="news1" class="hidden">
+                        <h1 class="text-3xl font-bold text-darkGreen mb-6">国标赋能 产业迎新——GB16663-2025正式发布，醇基燃料确立民用液体新能源唯一地位</h1>
+                        <p class="text-sm text-gray-500 mb-8">发布时间：2025-8-29</p>
+                        
+                        <img src="images/GB.png" alt="国标" class="w-full h-auto mb-8 rounded-sm">
+                        <img src="images/GBmy.png" alt="国标民用部分" class="w-full h-auto mb-8 rounded-sm">
+
+                        <p class="mb-4 leading-relaxed">
+                            2025年8月29日，国家标准化管理委员会发布《GB 16663-2025 醇基液体燃料》国家标准，该标准将于2026年9月1日正式实施，全面替代1996年版旧标准，标志着我国醇基液体燃料行业进入规范化、高质量发展的全新阶段。值得关注的是，该标准明确确立了醇基燃料作为国家标准化管理委员会唯一认定的新能源民用液体燃料的核心地位，为行业发展划定清晰方向，也为我司深耕醇基液体燃料领域注入强劲动力。
+                        </p>
+                        <p class="mb-4 leading-relaxed">
+                            新国标最具里程碑意义的突破，便是明确界定醇基燃料的新能源属性，并确立其作为民用液体燃料中唯一新能源品类的地位这一认定，不仅是国家对醇基燃料清洁、低碳、高效特性的高度认可，更是对其在民用能源替代领域重要价值的充分肯定。醇基燃料以甲醇为主体配置，常温下为液体，无需加压使用，爆炸风险远低于液化石油气和天然气，燃烧后仅排放水和二氧化碳，无油烟、无残留、无致癌物，兼具安全性、环保性与经济性三重优势，广泛应用于餐饮、民用取暖、小型工业加热等多个民生场景，北京冬奥会吉祥物冰墩墩烧制、杭州亚运会主火炬燃烧均采用了醇基燃料，其新能源价值已得到实践验证。
+                        </p>
+                        <p class="mb-4 leading-relaxed">
+                            多年来，我司始终专注于醇基液体燃料的全流程，从原材料采购、到储存运输，建立了全流程标准化管控体系，严格遵循危险化学品管理相关规定，确保每一批产品都符合行业规范。此次GB 16663-2025的正式发布，以及醇基燃料新能源地位的明确，不仅为行业发展扫清了认知障碍、划定了合规边界，更让我司的发展方向更加清晰、发展信心更加坚定。
+                        </p>
+                        <p class="mb-4 leading-relaxed">
+                            未来，我司将以GB 16663-2025新国标实施为契机，进一步深化技术研发，优化产品配方，严格按照新国标要求完善生产、检测、服务全链条管理，确保产品质量与安全性能全面达标，为广大用户提供更安全、更环保、更高效的醇基液体燃料产品。同时，我司将积极践行企业社会责任，主动传播醇基燃料的新能源优势与合规使用知识，助力规范行业秩序，推动醇基燃料这一唯一新能源民用液体燃料品类普及应用，为国家能源结构优化、“双碳”目标实现与民生福祉提升贡献企业力量。
+                        </p>
+                        <p class="leading-relaxed">
+                            国标领航，聚力前行。GB 16663-2025的发布，为醇基液体燃料行业带来了前所未有的发展机遇，也为我司的高质量发展指明了方向。我司将以此次国标发布为新起点，坚守初心、深耕细作，持续提升核心竞争力，致力于成为醇基液体燃料领域的标杆企业，与行业同仁携手，共同推动新能源民用液体燃料产业迈向更高质量的发展新阶段！
+                        </p>
+                    </div>
+                    
+                    <!-- 新闻2内容 -->
+                    <div id="news2" class="hidden">
+                        <h1 class="text-3xl font-bold text-darkGreen mb-6">筑牢安全防线 赋能绿色发展———我司醇基液体燃料成功获得太平洋保险承保</h1>
+                        <p class="text-sm text-gray-500 mb-8">发布时间：2025-12-18</p>
+                        
+                        <img src="images/baoxiandan.png" alt="保险单" class="w-full h-auto mb-8 rounded-sm">
+                        
+                        <p class="mb-4 leading-relaxed">
+                            近日，我司核心产品———醇基液体燃料顺利通过中国太平洋财产保险股份有限公司（以下简称“太平洋保险”）严格的风险评估与资质审核，正式获得产品责任及相关风险承保保障。此次承保的顺利落地，不仅是太平洋保险对我司醇基液体燃料产品质量、安全性能的高度认可，更是我司坚守安全底线、践行责任担当，推动新型燃料行业规范化、安全化发展的重要里程碑。
+                        </p>
+                        <p class="mb-4 leading-relaxed">
+                           醇基液体燃料作为一种以甲醇、乙醇为主混配的新型环保燃料，凭借成本低、燃烧效率高、污染排放少等优势，广泛应用于餐饮、工业加热、民用取暖等多个领域，成为传统化石燃料的重要环保替代产品。但同时，醇基燃料也因配方多样、着火后不易扑灭等特性，存在一定的安全风险，其产品安全性一直是行业关注的核心焦点，也是我司长期以来的研发与管控重点。为切实保障产品使用安全，守护用户生命财产权益，我司自公司创立之初，便严格遵循行业相关标准，从原材料采购、生产工艺管控、产品质量检测到储存运输指导，建立了全流程、全方位的安全管理体系。
+                        </p>
+                        <p class="mb-4 leading-relaxed">
+                            中国太平洋财产保险股份有限公司作为国内领先的综合性保险企业，在产品责任保险领域拥有丰富的经验和专业的风险评估能力，其承保标准严苛，对投保产品的安全性、可靠性有着极高的要求。此次太平洋保险经过多轮实地考察、技术审核与风险评估，充分认可我司醇基液体燃料的产品质量与安全管控水平，最终达成承保合作，为我司该产品提供涵盖产品责任、意外损失等多方面的风险保障，进一步为产品使用安全增添了一道坚实的“保险屏障”，也让广大用户能够更安心、更放心地使用我司产品。
+                        </p>
+                        <p class="leading-relaxed">
+                            此次成功获得太平洋保险承保，是行业与市场对我司产品实力的高度肯定，更是我司持续提升产品安全与品质的动力。未来，我司将以此次合作为契机，进一步深化与太平洋保险的协同联动，借助专业的风险保障服务，持续优化产品配方与安全管控体系，严格遵守产品安全相关规范，不断提升产品的安全性、稳定性与环保性。同时，我们将积极履行企业社会责任，推动醇基液体燃料行业的标准化、规范化发展，为绿色低碳发展贡献企业力量，为广大用户提供更安全、更优质、更环保的新型燃料产品。
+                        </p>
+                    </div>
+                    
+                    <!-- 新闻3内容 -->
+                    <div id="news3" class="hidden">
+                        <h1 class="text-3xl font-bold text-darkGreen mb-6">液化气受国际形势影响大幅上涨 醇基液体燃料为你保价护航</h1>
+                        <p class="text-sm text-gray-500 mb-8">发布时间：2026-4-1</p>
+                        
+                        <img src="https://picsum.photos/id/1069/800/400" alt="签约仪式" class="w-full h-auto mb-8 rounded-sm">
+                        
+                        <p class="mb-4 leading-relaxed">
+                            进入 2026 年 3 月以来，受国际地缘政治冲突、全球能源供应链紧张、原油价格持续走高多重因素叠加影响，国内液化石油气（LPG）市场价格出现大幅上涨，部分地区零售价格涨幅超30%，餐饮、酒店、食堂及工商业用户成本压力显著增加，能源供应稳定性面临考验。
+                        </p>
+                        <p class="mb-4 leading-relaxed">
+                            作为高度依赖进口的能源品种，我国液化气对外依存度超 60%。近期中东关键能源通道受阻、全球供应收缩，直接推高进口成本，国内液化气价格快速攀升且波动加剧、后市走势不明，给各类用户带来持续经营压力。面对液化气价格暴涨、供应不稳的局面，醇基液体燃料凭借稳定、经济、安全、环保等综合优势，成为替代传统液化气的理想选择，为用户成本管控与能源保障保驾护航。
+                        </p>
+                        <p class="mb-4 leading-relaxed">
+                            醇基液体燃料是以醇类为主要原料调配的清洁液体燃料，已在全国餐饮、工业、食堂等场景广泛应用，具备四大核心优势：
+						 <p class="mb-4 leading-relaxed">
+							1.成本更省，抗涨价能力强：价格稳定不受国际油气波动影响，综合使用成本比液化气低 20%-30%，长期使用显著降低开支。<br>
+							2.安全更优，杜绝爆炸风险：常温常压液态储存，无需高压钢瓶；泄漏易发现、遇水可灭火，无爆炸、无燃气中毒隐患。<br>
+							3.环保清洁，燃烧无残留：富氧燃烧充分、无黑烟、无积碳、不黑锅底，废气排放远优于液化气，符合环保要求。<br>
+							4.供应稳定，使用便捷：储存运输简单、配送及时，不受国际形势与期货波动影响，能源供应更可控。
+                         </p>
+						</p>
+                        <p class="leading-relaxed">
+                            当前国际能源市场不确定性增加，液化气价格高位运行已成阶段性趋势。对于餐饮商家、企事业单位食堂、工厂锅炉等用气大户而言，尽快切换醇基液体燃料，既能规避价格上涨风险，又能提升安全水平、降低综合成本，是当前最稳妥、最经济的能源解决方案。稳定能源、降低成本、安全可靠——醇基液体燃料，在能源波动时期为您稳稳护航！
+                        </p>
+                    </div>
+                    
+                    <!-- 新闻4内容 -->
+                    <div id="news4" class="hidden">
+                        <h1 class="text-3xl font-bold text-darkGreen mb-6">醇基燃料在北方采暖市场的应用规模持续扩大</h1>
+                        <p class="text-sm text-gray-500 mb-8">发布时间：2025-09-05</p>
+                        
+                        <img src="https://picsum.photos/id/1076/800/400" alt="采暖应用" class="w-full h-auto mb-8 rounded-sm">
+                        
+                        <p class="mb-4 leading-relaxed">
+                            随着北方采暖季的临近，醇基液体燃料凭借其环保、经济、安全等优势，在农村和城镇采暖市场的应用规模持续扩大。据行业协会统计，2025年北方地区醇基采暖燃料的预计销量将达到500万吨，同比增长25%。
+                        </p>
+                        <p class="mb-4 leading-relaxed">
+                            与传统的燃煤、燃气采暖相比，醇基燃料采暖具有明显优势：一是环保性好，燃烧过程无烟尘、无硫化物排放，符合大气污染防治要求；二是经济性高，使用成本比燃气低20%-30%；三是安全性强，常温常压储存，不易爆炸，使用风险低。
+                        </p>
+                        <p class="mb-4 leading-relaxed">
+                            我公司作为北方地区最大的醇基采暖燃料供应商之一，已在河北、山东、山西、内蒙古等省份建立了10个生产基地和50个配送中心，能够满足北方地区的采暖燃料需求。今年以来，公司已接到各类采暖燃料订单150万吨，同比增长30%。
+                        </p>
+                        <p class="leading-relaxed">
+                            为保障采暖季的燃料供应，公司已提前储备原料，增加生产班次，确保产品供应稳定。同时，公司还将为用户提供免费的锅炉改造、安全培训等增值服务，推动醇基燃料在采暖领域的普及应用。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-darkGreen text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-4">&copy; 贵州盛弘图能源科技有限公司 版权所有</p>
+            <p class="text-sm text-green-200">绿色能源 · 科技引领 · 持续发展</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 根据URL参数显示对应新闻
+        function showNewsDetail() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const newsId = urlParams.get('id');
+            
+            if (newsId) {
+                const newsElement = document.getElementById(`news${newsId}`);
+                if (newsElement) {
+                    newsElement.classList.remove('hidden');
+                } else {
+                    // 默认显示第一条新闻
+                    document.getElementById('news1').classList.remove('hidden');
+                }
+            } else {
+                // 默认显示第一条新闻
+                document.getElementById('news1').classList.remove('hidden');
+            }
+        }
+
+        // 页面加载时显示新闻详情
+        window.addEventListener('load', showNewsDetail);
+    </script>
+</body>
+</html>

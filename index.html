@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贵州盛弘图能源科技有限公司 - 醇基液体燃料</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入字体图标 -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 引入高级中文字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- 自定义配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // 墨绿色主色调（高端大气）
+                        darkGreen: '#0a3d30',
+                        greenLight: '#105c4b',
+                        greenBg: '#f8faf9',
+                    },
+                    fontFamily: {
+                        // 高级衬线字体
+                        serifSc: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            }
+            /* 修改新闻容器为手动滚动 */
+            .news-scroll-container {
+                overflow-y: auto;
+                height: 400px;
+                scrollbar-width: thin;
+                scrollbar-color: #105c4b #f8faf9;
+            }
+            /* 自定义滚动条样式 */
+            .news-scroll-container::-webkit-scrollbar {
+                width: 6px;
+            }
+            .news-scroll-container::-webkit-scrollbar-track {
+                background: #f8faf9;
+            }
+            .news-scroll-container::-webkit-scrollbar-thumb {
+                background-color: #105c4b;
+                border-radius: 6px;
+            }
+        }
+    </style>
+</head>
+
+<body class="font-serifSc bg-greenBg text-gray-800">
+    <!-- 导航栏 -->
+    <nav class="bg-darkGreen text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <!-- 品牌logo -->
+                <a href="#" class="flex items-center gap-2 text-2xl font-bold tracking-wider">
+				<img src="images/logo.png" alt="盛弘图能源logo" class="h-10 w-auto">
+				盛弘图能源
+				</a>
+                
+                <!-- 移动端菜单按钮 -->
+                <button id="menuBtn" class="md:hidden text-white focus:outline-none">
+                    <i class="fa fa-bars text-xl"></i>
+                </button>
+                
+                <!-- 导航菜单 -->
+                <ul id="navMenu" class="hidden md:flex space-x-8 uppercase text-sm font-semibold">
+                    <li><a href="#home" class="hover:text-green-200 transition-colors">首页</a></li>
+                    <li><a href="#about" class="hover:text-green-200 transition-colors">关于我们</a></li>
+                    <li><a href="#fuel-intro" class="hover:text-green-200 transition-colors">醇基液体燃料介绍</a></li>
+                    <li><a href="#projects" class="hover:text-green-200 transition-colors">公司项目</a></li>
+                    <li><a href="#cases" class="hover:text-green-200 transition-colors">案例</a></li>
+                    <li><a href="#news" class="hover:text-green-200 transition-colors">新闻动态</a></li>
+                </ul>
+            </div>
+            
+            <!-- 移动端展开菜单 -->
+            <ul id="mobileMenu" class="hidden md:hidden mt-4 space-y-3 uppercase text-sm font-semibold">
+                <li><a href="#home" class="block hover:text-green-200 transition-colors">首页</a></li>
+                <li><a href="#about" class="block hover:text-green-200 transition-colors">关于我们</a></li>
+                <li><a href="#fuel-intro" class="block hover:text-green-200 transition-colors">醇基液体燃料介绍</a></li>
+                <li><a href="#projects" class="block hover:text-green-200 transition-colors">公司项目</a></li>
+                <li><a href="#cases" class="block hover:text-green-200 transition-colors">案例</a></li>
+                <li><a href="#news" class="block hover:text-green-200 transition-colors">新闻动态</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 首页banner -->
+    <section id="home" class="bg-darkGreen h-[80vh] flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/20"></div>
+        <div class="container mx-auto px-4 text-center z-10">
+            <h1 class="text-[clamp(2.5rem,8vw,5rem)] font-black text-white text-shadow mb-6 leading-tight">
+                贵州盛弘图能源科技有限公司<br>醇基液体燃料
+            </h1>
+            <p class="text-[clamp(1rem,2vw,1.25rem)] text-green-100 max-w-2xl mx-auto mb-8">
+                专注民用与车用醇基燃料研发、生产、应用，引领清洁能源新方向
+            </p>
+            <a href="#fuel-intro" class="inline-block bg-white text-darkGreen px-8 py-3 rounded-sm font-semibold hover:bg-green-100 transition-colors">
+                了解更多
+            </a>
+        </div>
+        <!-- 背景装饰 -->
+        <div class="absolute inset-0 bg-[url('images/shouye.jpg')] bg-cover bg-center opacity-30"></div>
+    </section>
+
+    <!-- 关于我们（增加图片） -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-darkGreen mb-12 text-center">关于我们</h2>
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+                <!-- 图片部分 -->
+                <div class="rounded-sm overflow-hidden shadow-lg">
+                    <img src="images/ditu.png" alt="地图" class="w-full h-auto hover:scale-105 transition-transform duration-500">
+                </div>
+                <!-- 文字部分 -->
+                <div>
+                    <p class="mb-6 leading-relaxed">
+                        我司作为一家专注于能源科技领域十二年的企业，自创立起，就始终秉持着创新、高效、绿色的发展理念，积极投身于能源技术的研发与应用，致力于为市场提供优质、可靠的能源解决方案。
+                    </p>
+                    <p class="mb-6 leading-relaxed">
+                        在公司的布局发展中，旗下多家子公司协同发展，共同发力醇基液体燃料的民用市场，总公司位于贵州省贵阳市金融城核心地段，三家子公司分别位于贵阳市乌当区、贵阳市观山湖区、贵阳市南明区。现如今，公司主营两大板块，一是民用醇基液体燃料，二是车用M100甲醇燃料。公司仍在不断拓展业务版图，提升醇基液体燃料的市场覆盖率。
+                    </p>
+                    <p class="leading-relaxed">
+                        成立至今，公司始终将技术研发和服务质量放在首位，组建了一支专业的技术团队，不断对醇基液体燃料的生产工艺、储存运输技术进行优化创新，确保产品质量稳定可靠。同时，公司建立了完善的售后服务体系，为客户提供及时、专业的技术支持和售后保障，让客户无后顾之忧。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 醇基液体燃料介绍 -->
+    <section id="fuel-intro" class="py-20 bg-greenBg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-darkGreen mb-12 text-center">醇基液体燃料介绍</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white p-8 shadow-md mb-8">
+                    <h3 class="text-xl font-semibold text-greenLight mb-4">产品定义</h3>
+                    <p class="mb-4 leading-relaxed">
+                        醇基液体燃料是以甲醇为主要原料，辅以其他添加剂调配而成的新型清洁燃料，可替代柴油、液化气、天然气等传统燃料，广泛应用于餐饮、采暖、工业加热、汽车动力等领域。
+                    </p>
+                </div>
+                <div class="bg-white p-8 shadow-md mb-8">
+                    <h3 class="text-xl font-semibold text-greenLight mb-4">产品优势</h3>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>环保清洁：燃烧产物主要为二氧化碳和水，无烟尘、无硫化物排放</li>
+                        <li>安全可靠：闪点高，不易挥发，储存和使用安全性优于汽油、液化气</li>
+                        <li>经济实惠：价格低于传统燃料，使用成本降低30%</li>
+                        <li>来源广泛：甲醇可通过煤炭、天然气、生物质等多种原料制取</li>
+                        <li>应用广泛：可满足民用、工业、车用等多种场景的能源需求</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 shadow-md">
+                    <h3 class="text-xl font-semibold text-greenLight mb-4">技术指标</h3>
+                    <p class="leading-relaxed">
+                        产品符合国家相关标准，国标16663-2025醇基液体燃料是唯一被国家标准委员会确定为新能源的民用液体燃料。甲醇含量≥99.5%，热值≥4600kcal/kg，闪点≥55℃，pH值6.5-8.5。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 公司项目（增加图片） -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-darkGreen mb-12 text-center">公司项目</h2>
+            
+            <!-- 民用醇基液体燃料 -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-semibold text-greenLight mb-8 text-center">民用醇基液体燃料</h3>
+                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <!-- 图片 -->
+                    <div class="md:col-span-1 rounded-sm overflow-hidden shadow-md">
+                        <img src="images/tong.jpg" alt="燃料桶" class="w-full h-auto">
+                    </div>
+                    <!-- 内容 -->
+                    <div class="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="bg-greenBg p-8 shadow-md">
+                            <h4 class="text-lg font-semibold mb-4">应用场景</h4>
+                            <ul class="list-disc list-inside space-y-2">
+                                <li>餐饮行业：酒店、饭店、小吃店等厨房炉灶燃料</li>
+                                <li>居民采暖：农村、城镇家庭取暖锅炉燃料</li>
+                                <li>工业辅助：小型工业炉、烘干设备加热燃料</li>
+                                <li>商业采暖：商场、写字楼、医院等集中供暖</li>
+                            </ul>
+                        </div>
+                        <div class="bg-greenBg p-8 shadow-md">
+                            <h4 class="text-lg font-semibold mb-4">产品特点</h4>
+                            <ul class="list-disc list-inside space-y-2">
+                                <li>火力强劲：燃烧温度可达1200℃以上，满足烹饪需求</li>
+                                <li>节能环保：相比液化气节能15%以上，无废气排放</li>
+                                <li>使用方便：常温常压储存，无需专用钢瓶</li>
+                                <li>成本可控：价格稳定，不受国际油价波动影响</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- M100车用甲醇燃料 -->
+            <div>
+                <h3 class="text-2xl font-semibold text-greenLight mb-8 text-center">M100车用甲醇燃料</h3>
+                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <!-- 内容 -->
+                    <div class="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8 order-2 md:order-1">
+                        <div class="bg-greenBg p-8 shadow-md">
+                            <h4 class="text-lg font-semibold mb-4">产品特性</h4>
+                            <ul class="list-disc list-inside space-y-2">
+                                <li>高清洁性：有效减少发动机积碳，延长发动机寿命</li>
+                                <li>动力强劲：辛烷值高，抗爆性好，动力性优于汽油</li>
+                                <li>能耗经济：百公里能耗成本比汽油低30%-40%</li>
+                                <li>适配性强：可用于专用甲醇汽车或改装车辆</li>
+                            </ul>
+                        </div>
+                        <div class="bg-greenBg p-8 shadow-md">
+                            <h4 class="text-lg font-semibold mb-4">推广优势</h4>
+                            <ul class="list-disc list-inside space-y-2">
+                                <li>政策支持：符合国家清洁能源发展战略</li>
+                                <li>资源保障：国内甲醇产能充足，供应稳定</li>
+                                <li>减排显著：相比汽油可减少碳排放约15%</li>
+                                <li>经济效益：降低物流、客运等行业运营成本</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- 图片 -->
+                    <div class="md:col-span-1 rounded-sm overflow-hidden shadow-md order-1 md:order-2">
+                        <img src="images/M100.jpg" alt="M100" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 案例（修改链接指向详情页） -->
+    <section id="cases" class="py-20 bg-greenBg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-darkGreen mb-12 text-center">案例展示</h2>
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- 案例1 -->
+                <div class="bg-white shadow-md hover:shadow-lg transition-shadow">
+                    <img src="https://picsum.photos/id/1076/600/400" alt="餐饮行业应用案例" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-greenLight mb-2">餐饮行业应用</h3>
+                        <p class="text-gray-600 mb-4">连锁餐饮品牌黔阿牛醇基燃料替换项目</p>
+                        <a href="case-detail.html?id=1" class="text-darkGreen hover:text-greenLight font-semibold">查看详情 <i class="fa fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+                <!-- 案例2 -->
+                <div class="bg-white shadow-md hover:shadow-lg transition-shadow">
+                    <img src="images/guojia.png" alt="国家方面应用" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-greenLight mb-2">国家方面应用</h3>
+                        <p class="text-gray-600 mb-4">冰墩墩、亚运会火炬都是他！</p>
+                        <a href="case-detail.html?id=2" class="text-darkGreen hover:text-greenLight font-semibold">查看详情 <i class="fa fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+                <!-- 案例3 -->
+                <div class="bg-white shadow-md hover:shadow-lg transition-shadow">
+                    <img src="https://picsum.photos/id/1069/600/400" alt="车用燃料案例" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-greenLight mb-2">物流车队改造</h3>
+                        <p class="text-gray-600 mb-4">某物流公司200台货运车辆M100甲醇燃料改造</p>
+                        <a href="case-detail.html?id=3" class="text-darkGreen hover:text-greenLight font-semibold">查看详情 <i class="fa fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 新闻动态（改为手动滚动） -->
+    <section id="news" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-darkGreen mb-12 text-center">新闻动态</h2>
+            
+            <div class="max-w-4xl mx-auto news-scroll-container border border-gray-200 rounded-sm">
+                <!-- 新闻列表 -->
+                <div class="space-y-6 p-6">
+                    <!-- 新闻1 -->
+                    <div class="border-b border-gray-100 pb-6">
+                        <h3 class="text-xl font-semibold text-greenLight mb-2">
+                            <a href="news-detail.html?id=1" class="hover:text-darkGreen transition-colors">
+                                国标赋能 产业迎新——GB16663-2025正式发布，醇基燃料确立民用液体新能源唯一地位
+                            </a>
+                        </h3>
+                        <p class="text-sm text-gray-500 mb-2">发布时间：2025-8-29</p>
+                        <p class="text-gray-700">
+                            2025年8月29日，国家标准化管理委员会发布《GB 16663-2025 醇基液体燃料》国家标准...
+                        </p>
+                        <a href="news-detail.html?id=1" class="inline-block mt-3 text-darkGreen hover:text-greenLight text-sm font-semibold">
+                            阅读全文 <i class="fa fa-angle-right ml-1"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- 新闻2 -->
+                    <div class="border-b border-gray-100 pb-6">
+                        <h3 class="text-xl font-semibold text-greenLight mb-2">
+                            <a href="news-detail.html?id=2" class="hover:text-darkGreen transition-colors">
+                                筑牢安全防线 赋能绿色发展———我司醇基液体燃料成功获得太平洋保险承保
+                            </a>
+                        </h3>
+                        <p class="text-sm text-gray-500 mb-2">发布时间：2025-11-15</p>
+                        <p class="text-gray-700">
+                            近日，我司核心产品———醇基液体燃料顺利通过中国太平洋财产保险股份有限公司（以下简称“太平洋保险”）严格的风险评估与资质审核...
+                        </p>
+                        <a href="news-detail.html?id=2" class="inline-block mt-3 text-darkGreen hover:text-greenLight text-sm font-semibold">
+                            阅读全文 <i class="fa fa-angle-right ml-1"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- 新闻3 -->
+                    <div class="border-b border-gray-100 pb-6">
+                        <h3 class="text-xl font-semibold text-greenLight mb-2">
+                            <a href="news-detail.html?id=3" class="hover:text-darkGreen transition-colors">
+                                液化气受国际形势影响大幅上涨 醇基液体燃料为你保价护航
+                            </a>
+                        </h3>
+                        <p class="text-sm text-gray-500 mb-2">发布时间：2026-4-1</p>
+                        <p class="text-gray-700">
+                            进入 2026 年 3 月以来，受国际地缘政治冲突、全球能源供应链紧张、原油价格持续走高多重因素叠加影响，国内液化石油气（LPG）市场价格出现大幅上涨...
+                        </p>
+                        <a href="news-detail.html?id=3" class="inline-block mt-3 text-darkGreen hover:text-greenLight text-sm font-semibold">
+                            阅读全文 <i class="fa fa-angle-right ml-1"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- 新闻4 -->
+                    <div class="border-b border-gray-100 pb-6">
+                        <h3 class="text-xl font-semibold text-greenLight mb-2">
+                            <a href="news-detail.html?id=4" class="hover:text-darkGreen transition-colors">
+                                醇基燃料在北方采暖市场的应用规模持续扩大
+                            </a>
+                        </h3>
+                        <p class="text-sm text-gray-500 mb-2">发布时间：2025-09-05</p>
+                        <p class="text-gray-700">
+                            随着北方采暖季临近，醇基液体燃料凭借环保、经济、安全等优势，在农村和城镇采暖市场的应用规模持续扩大，预计今年销量将增长25%...
+                        </p>
+                        <a href="news-detail.html?id=4" class="inline-block mt-3 text-darkGreen hover:text-greenLight text-sm font-semibold">
+                            阅读全文 <i class="fa fa-angle-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 滚动提示（修改为手动滚动提示） -->
+            <p class="text-center text-gray-500 mt-4 text-sm">
+                <i class="fa fa-mouse-pointer mr-1"></i> 鼠标滚轮可上下滚动查看更多新闻 <i class="fa fa-mouse-pointer ml-1"></i>
+            </p>
+        </div>
+    </section>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // 关闭移动端菜单
+                    document.getElementById('mobileMenu').classList.add('hidden');
+                }
+            });
+        });
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+                nav.classList.remove('py-3');
+            } else {
+                nav.classList.add('py-3');
+                nav.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+</html>
